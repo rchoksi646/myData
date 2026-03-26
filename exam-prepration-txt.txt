@@ -1,0 +1,41 @@
+🧭 1. Cloud Concepts (24%)
+What is Cloud Computing?
+Cloud Computing is the delivery of computing services—like servers, storage, databases, networking, software, analytics, and intelligence—over the internet (“the cloud”) to offer faster innovation, flexible resources, and economies of scale.
+
+
+🌥️ Key Characteristics of Cloud Computing
+On-Demand Self-Service,Broad Network Access,Resource Pooling,Rapid Elasticity,Measured Service
+
+AWS (Amazon Web Services) leading cloud provider.
+Infrastructure as a Service (IaaS): EC2, S3, VPC
+Platform as a Service (PaaS): Elastic Beanstalk
+Software as a Service (SaaS): AWS Managed Services
+
+Benefits of Cloud (Agility, Elasticity, Cost Savings)
+Cloud Deployment Models: Public, Private, Hybrid
+AWS Global Infrastructure: Regions, Availability Zones, Edge Locations
+Cloud Economics: CapEx vs OpEx, scalability, elasticity
+
+
+🔐 2. Security and Compliance (30%)
+AWS Shared Responsibility Model
+Identity and Access Management (IAM)
+AWS Security Services: Shield, WAF, GuardDuty, CloudTrail
+Encryption: At rest and in transit
+Compliance Programs: GDPR, HIPAA, ISO, SOC
+
+
+⚙️ 3. Cloud Technology and Services (34%)
+Compute: EC2, Lambda, Elastic Beanstalk, Lightsail
+Storage: S3, EBS, Glacier, Storage Gateway
+Networking: VPC, Route 53, CloudFront
+Databases: RDS, DynamoDB, Redshift
+Monitoring & Management: CloudWatch, CloudFormation, Trusted Advisor
+
+
+💰 4. Billing, Pricing, and Support (12%)
+AWS Pricing Models: On-demand, Reserved, Spot, Savings Plans
+AWS Free Tier
+Cost Management Tools: Cost Explorer, Budgets, Pricing Calculator
+AWS Support Plans: Basic, Developer, Business, Enterprise
+Consolidated Billing and Organizations
